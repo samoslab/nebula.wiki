@@ -1,4 +1,4 @@
-1. Download the correct version from github ("https://github.com/samoslab/nebula/releases/tag/nebula-provider-1.0":https://github.com/samoslab/nebula/releases/tag/nebula-provider-1.0) , for example, if you are amd64 linux:
+1. Download the correct version from github (https://github.com/samoslab/nebula/releases/tag/nebula-provider-1.0) , for example, if you are amd64 linux:
 
 <pre><code>wget https://github.com/samoslab/nebula/releases/download/nebula-provider-1.0/nebula-provider-1.0.0-linux-amd64.tar.bz2
 wget https://github.com/samoslab/nebula/releases/download/nebula-provider-1.0/nebula-provider-1.0.0-linux-arm64.tar.bz2-sha256sum.txt</code></pre>
